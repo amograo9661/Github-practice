@@ -1,1 +1,1 @@
-# My GitHub Practice Repository
+# My GitHub Learning and Practice Repository
